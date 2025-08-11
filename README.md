@@ -1,2 +1,3 @@
 # pythonclimateactivity
-.
+##Halkı bilinçlendirmek
+
