@@ -1,0 +1,9 @@
+1> Flask kullanarak websitesini yaratmak
+2> Jinja kullanarak bir template seçmek
+3> Sitenin backend kısmını geliştirme
+ *1 Tuşları çalışır hale getirme
+   3.1.1> (Chatbot tuşu, hakkında tuşu, amacımız tuşu)
+  *2 Tasarım kısmı
+    3.2.1> Sitenin kaydırış kısmını ayarlama
+    3.2.2> İnteraktif animasyonlar ekleme
+    3.2.3> 
